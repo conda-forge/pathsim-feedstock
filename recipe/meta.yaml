@@ -1,5 +1,5 @@
 {% set name = "pathsim" %}
-{% set version = "0.33.0" %}
+{% set version = "0.34.0" %}
 {% set python_min = "3.8" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pathsim-{{ version }}.tar.gz
-  sha256: df17a62dae5dc2ab989958cec9c1b69497a10996fb2b7e965a212c125398374d
+  sha256: 1ea4e54d3285126ac51d2b2f1a198ba585679fc9dbcfd25316872c52257a8b7a
 
 build:
   noarch: python
